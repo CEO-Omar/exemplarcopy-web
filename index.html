@@ -82,6 +82,23 @@
       border-radius: 2px 2px 0 0;
     }
     .product-card:hover .card-accent-bar { transform: scaleX(1); }
+
+    .give-card {
+      transition: transform 0.26s ease, box-shadow 0.26s ease, border-color 0.26s ease;
+    }
+    .give-card:hover {
+      box-shadow: 0 0 0 1px rgba(245,158,11,0.45), 0 28px 64px rgba(0,0,0,0.5);
+      border-color: rgba(245,158,11,0.55);
+    }
+    .give-card:hover .visit-link { color: #fbbf24; }
+    .give-accent-bar {
+      height: 2px;
+      background: linear-gradient(90deg, #d97706, #fbbf24);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .give-card:hover .give-accent-bar { transform: scaleX(1); }
   </style>
 </head>
 <body class="text-slate-300 font-sans antialiased min-h-screen flex flex-col">
@@ -105,6 +122,7 @@
       <!-- Nav -->
       <nav class="hidden sm:flex items-center gap-7 text-sm text-slate-500">
         <a href="#products" class="hover:text-slate-200 transition-colors duration-200">Products</a>
+        <a href="#give-back" class="hover:text-slate-200 transition-colors duration-200">Give-Back</a>
         <a href="#contact"  class="hover:text-slate-200 transition-colors duration-200">Contact</a>
         <a
           href="mailto:ceo@exemplarcopy.com"
@@ -115,9 +133,10 @@
       </nav>
 
       <!-- Mobile menu placeholder -->
-      <a href="mailto:ceo@exemplarcopy.com" class="sm:hidden text-xs text-slate-400 hover:text-slate-100 transition-colors">
-        Contact
-      </a>
+      <div class="sm:hidden flex items-center gap-4 text-xs text-slate-400">
+        <a href="#give-back" class="hover:text-slate-100 transition-colors">Give-Back</a>
+        <a href="mailto:ceo@exemplarcopy.com" class="hover:text-slate-100 transition-colors">Contact</a>
+      </div>
     </div>
   </header>
 
@@ -182,7 +201,7 @@
         <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-brand/70 mb-3">Our Portfolio</p>
         <h2 class="text-2xl sm:text-3xl font-bold text-slate-100 tracking-tight">Active Properties</h2>
         <p class="text-slate-500 text-sm mt-3 max-w-md mx-auto">
-          Independent digital platforms built and operated by Exemplar Copy LLC.
+          Commercial platforms built and operated by Exemplar Copy LLC.
         </p>
       </div>
 
@@ -357,48 +376,59 @@
           </div>
         </a>
 
-        <!-- ── MilRenter ── -->
-        <a
-          href="https://www.milrenter.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="product-card group flex flex-col rounded-2xl border border-slate-800 bg-slate-900/55 backdrop-blur-sm overflow-hidden cursor-pointer hover:-translate-y-1 hover:border-indigo-500/40 hover:shadow-lg hover:shadow-indigo-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/60"
-          aria-label="Visit MilRenter"
-        >
-          <div class="card-accent-bar w-full"></div>
-          <div class="p-8 flex flex-col flex-1">
+      </div><!-- /grid -->
+    </div>
+  </section>
 
-            <div class="card-icon mb-6 h-12 w-12 overflow-hidden rounded-xl border border-slate-700/80">
-              <img src="./logos/milrenter.png" alt="" class="h-full w-full object-cover" draggable="false" />
-            </div>
+  <!-- ══════════════════════════════════════════════════════════════
+       GIVE-BACK — MilRenter is not a commercial product
+  ══════════════════════════════════════════════════════════════ -->
+  <section id="give-back" class="border-t border-amber-900/50 bg-amber-950/25 py-24 sm:py-28 px-6 sm:px-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10 max-w-2xl">
+        <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-amber-400/90 mb-3">Separate from our products</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-100 tracking-tight">Corporate give-back</h2>
+        <p class="text-slate-400 text-sm sm:text-base leading-relaxed mt-4">
+          MilRenter is not a commercial property. It is Exemplar Copy’s nonprofit initiative: our philanthropic give-back to the veteran community and to America.
+        </p>
+      </div>
 
+      <a
+        href="https://www.milrenter.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="give-card group block max-w-3xl rounded-2xl border border-amber-900/60 bg-slate-950/70 overflow-hidden cursor-pointer hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400/60"
+        aria-label="Visit MilRenter, our veteran give-back"
+      >
+        <div class="give-accent-bar w-full"></div>
+        <div class="p-8 sm:p-10 flex flex-col sm:flex-row sm:items-start gap-6">
+          <div class="h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-amber-800/70">
+            <img src="./logos/milrenter.png" alt="" class="h-full w-full object-cover" draggable="false" />
+          </div>
+          <div class="min-w-0 flex-1">
             <div class="flex flex-wrap items-center gap-2.5 mb-3">
               <h3 class="text-lg font-bold text-slate-100">MilRenter</h3>
-              <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/20">
-                Housing · Military
+              <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-200 border border-amber-500/30">
+                Nonprofit initiative
               </span>
             </div>
-
-            <p class="text-slate-400 text-sm leading-relaxed mb-6">
-              Free military rentals and mil-to-mil VA home sales. No listing fees and no brokerage commission.
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Free military rentals and mil-to-mil VA home sales for service members and their families. No listing fees and no brokerage commission. Built as a public service, not as a line of business.
             </p>
-
             <div class="flex flex-wrap gap-2 mb-6">
-              <span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 border border-slate-700/80">Military Rentals</span>
-              <span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 border border-slate-700/80">VA Home Sales</span>
-              <span class="text-[11px] px-2.5 py-1 rounded-full bg-slate-800 text-slate-400 border border-slate-700/80">No Listing Fees</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-amber-950/80 text-amber-100/90 border border-amber-800/70">Veteran community</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-amber-950/80 text-amber-100/90 border border-amber-800/70">America</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-amber-950/80 text-amber-100/90 border border-amber-800/70">No listing fees</span>
             </div>
-
-            <div class="visit-link mt-auto flex items-center gap-1.5 text-slate-500 text-xs font-medium transition-colors duration-200">
+            <div class="visit-link flex items-center gap-1.5 text-amber-200/70 text-xs font-medium transition-colors duration-200">
               <span>milrenter.com</span>
               <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
               </svg>
             </div>
           </div>
-        </a>
-
-      </div><!-- /grid -->
+        </div>
+      </a>
     </div>
   </section>
 
