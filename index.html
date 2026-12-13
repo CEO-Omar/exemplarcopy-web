@@ -5,6 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Exemplar Copy LLC</title>
   <meta name="description" content="Exemplar Copy LLC (DBA HashSign). Veteran-Owned Small Business (VOSB). SAM.gov Active. Texas CMBL Registered Vendor. San Antonio, TX." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0a0a12" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Exemplar Copy LLC" />
+  <meta property="og:title" content="Exemplar Copy LLC" />
+  <meta property="og:description" content="Exemplar Copy LLC (DBA HashSign). Veteran-Owned Small Business (VOSB). SAM.gov Active. Texas CMBL Registered Vendor. San Antonio, TX." />
+  <meta property="og:url" content="https://exemplarcopy.com/" />
+  <meta property="og:image" content="https://exemplarcopy.com/brand/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Exemplar Copy LLC" />
+  <meta name="twitter:description" content="Exemplar Copy LLC (DBA HashSign). Veteran-Owned Small Business (VOSB). SAM.gov Active. Texas CMBL Registered Vendor. San Antonio, TX." />
+  <meta name="twitter:image" content="https://exemplarcopy.com/brand/og-image.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -99,6 +118,43 @@
       transition: transform 0.3s ease;
     }
     .give-card:hover .give-accent-bar { transform: scaleX(1); }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      min-width: 0;
+    }
+    .brand-mark { width: 36px; height: 36px; flex: none; display: block; }
+    .brand-word {
+      color: #ffffff;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      font-size: 1.08rem;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .brand-lockup:hover .brand-word { text-shadow: 0 0 16px rgba(129, 140, 248, 0.65); }
+    .nav-toggle {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .icon-close { display: none; }
+    .nav-drawer { display: none; }
+    #nav-toggle:checked ~ .site-bar .icon-open { display: none; }
+    #nav-toggle:checked ~ .site-bar .icon-close { display: block; }
+    #nav-toggle:checked ~ .nav-drawer { display: block; }
+    @media (min-width: 1024px) {
+      .nav-drawer { display: none !important; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -110,6 +166,8 @@
     "url": "https://exemplarcopy.com",
     "email": "ceo@exemplarcopy.com",
     "description": "Exemplar Copy LLC (DBA HashSign). Veteran-Owned Small Business (VOSB). Texas CMBL Registered Vendor. SAM.gov Active.",
+    "logo": "https://exemplarcopy.com/brand/exemplar-mark.svg",
+    "image": "https://exemplarcopy.com/brand/og-image.png",
     "sameAs": ["https://www.hashsign.io"],
     "address": {
       "@type": "PostalAddress",
@@ -143,35 +201,55 @@
        HEADER
   ══════════════════════════════════════════════════════════════ -->
   <header class="sticky top-0 z-50 border-b border-slate-800/60 bg-[#0d0f14]/80 backdrop-blur-md">
-    <div class="max-w-6xl mx-auto px-6 sm:px-8 h-16 flex items-center justify-between">
-
-      <!-- Logo -->
-      <a href="#" class="flex items-center">
-        <img
-          src="./logo.png"
-          alt="Exemplar Copy LLC Logo"
-          class="h-10 w-auto object-contain"
-          draggable="false"
-        />
-      </a>
-
-      <!-- Nav -->
-      <nav class="hidden sm:flex items-center gap-7 text-sm text-slate-500">
-        <a href="#products" class="hover:text-slate-200 transition-colors duration-200">Products</a>
-        <a href="#give-back" class="hover:text-slate-200 transition-colors duration-200">Give-Back</a>
-        <a href="#contact"  class="hover:text-slate-200 transition-colors duration-200">Contact</a>
-        <a
-          href="mailto:ceo@exemplarcopy.com"
-          class="ml-2 px-4 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-brand/50 hover:text-slate-100 transition-colors duration-200 text-xs font-medium"
-        >
-          Get in Touch
+    <div class="max-w-6xl mx-auto px-6 sm:px-8">
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" aria-label="Open menu" />
+      <div class="site-bar h-16 flex items-center justify-between gap-4">
+        <a href="/" class="brand-lockup" aria-label="Exemplar Copy">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="hbg" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#1A1B3A"/><stop offset="1" stop-color="#111226"/>
+              </linearGradient>
+              <linearGradient id="hshine" x1="32" y1="0" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="hec" x1="13" y1="17" x2="51" y2="47" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#A5B4FC"/><stop offset="1" stop-color="#818CF8"/>
+              </linearGradient>
+              <clipPath id="hclip"><rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14"/></clipPath>
+            </defs>
+            <g clip-path="url(#hclip)">
+              <rect width="64" height="64" fill="url(#hbg)"/>
+              <rect width="64" height="30" fill="url(#hshine)"/>
+            </g>
+            <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#818CF8" stroke-opacity="0.55" stroke-width="3"/>
+            <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#6366F1" stroke-width="1.5"/>
+            <path fill="url(#hec)" d="M13 17h18v6.6H19.6v5.1h8.6v6.6h-8.6v5.1H31V47H13z"/>
+            <path fill="url(#hec)" d="M35.5 17H51v6.6h-8.9v16.8H51V47H35.5z"/>
+          </svg>
+          <span class="brand-word">Exemplar Copy</span>
         </a>
-      </nav>
-
-      <!-- Mobile menu placeholder -->
-      <div class="sm:hidden flex items-center gap-4 text-xs text-slate-400">
-        <a href="#give-back" class="hover:text-slate-100 transition-colors">Give-Back</a>
-        <a href="mailto:ceo@exemplarcopy.com" class="hover:text-slate-100 transition-colors">Contact</a>
+        <nav class="hidden lg:flex items-center gap-6 text-sm text-slate-400" aria-label="Primary">
+          <a href="/#products" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Products</a>
+          <a href="/#give-back" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Give-Back</a>
+          <a href="/terms" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Terms</a>
+          <a href="/privacy" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Privacy</a>
+          <a href="/#contact" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Contact</a>
+          <a href="mailto:ceo@exemplarcopy.com" class="ml-1 px-4 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-brand/50 hover:text-slate-100 transition-colors duration-200 text-xs font-medium whitespace-nowrap">Get in Touch</a>
+        </nav>
+        <label for="nav-toggle" class="lg:hidden inline-flex items-center justify-center w-10 h-10 shrink-0 rounded-lg border border-slate-700 text-slate-100 cursor-pointer">
+          <span class="sr-only">Menu</span>
+          <svg class="icon-open w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </label>
+      </div>
+      <div class="nav-drawer border-t border-slate-800/70 py-2" aria-label="Mobile">
+        <a href="/#products" class="block py-3 text-sm text-slate-300 hover:text-white">Products</a>
+        <a href="/#give-back" class="block py-3 text-sm text-slate-300 hover:text-white">Give-Back</a>
+        <a href="/terms" class="block py-3 text-sm text-slate-300 hover:text-white">Terms</a>
+        <a href="/privacy" class="block py-3 text-sm text-slate-300 hover:text-white">Privacy</a>
+        <a href="/#contact" class="block py-3 text-sm text-slate-300 hover:text-white">Contact</a>
+        <a href="mailto:ceo@exemplarcopy.com" class="mt-2 mb-3 inline-flex px-4 py-2 rounded-lg border border-slate-700 text-slate-200 text-xs font-medium">Get in Touch</a>
       </div>
     </div>
   </header>
@@ -289,7 +367,7 @@
           <div class="p-8 flex flex-col flex-1">
 
             <div class="card-icon mb-6 h-12 w-12 overflow-hidden rounded-xl border border-slate-700/80">
-              <img src="./logos/hashsign.png" alt="" class="h-full w-full object-cover" draggable="false" />
+              <img src="/logos/hashsign.png" alt="" class="h-full w-full object-cover" draggable="false" />
             </div>
 
             <div class="flex flex-wrap items-center gap-2.5 mb-3">
@@ -331,7 +409,7 @@
           <div class="p-8 flex flex-col flex-1">
 
             <div class="card-icon mb-6 h-12 w-12 overflow-hidden rounded-xl border border-slate-700/80">
-              <img src="./logos/redkyn.png" alt="" class="h-full w-full object-cover" draggable="false" />
+              <img src="/logos/redkyn.png" alt="" class="h-full w-full object-cover" draggable="false" />
             </div>
 
             <div class="flex flex-wrap items-center gap-2.5 mb-3">
@@ -373,7 +451,7 @@
           <div class="p-8 flex flex-col flex-1">
 
             <div class="card-icon mb-6 h-12 w-12 overflow-hidden rounded-xl border border-slate-700/80">
-              <img src="./logos/hashsign.png" alt="" class="h-full w-full object-cover" draggable="false" />
+              <img src="/logos/hashsign.png" alt="" class="h-full w-full object-cover" draggable="false" />
             </div>
 
             <div class="flex flex-wrap items-center gap-2.5 mb-3">
@@ -415,7 +493,7 @@
           <div class="p-8 flex flex-col flex-1">
 
             <div class="card-icon mb-6 h-12 w-12 overflow-hidden rounded-xl border border-slate-700/80 bg-black">
-              <img src="./logos/hashsign-guard.png" alt="" class="h-full w-full object-contain" draggable="false" />
+              <img src="/logos/hashsign-guard.png" alt="" class="h-full w-full object-contain" draggable="false" />
             </div>
 
             <div class="flex flex-wrap items-center gap-2.5 mb-3">
@@ -450,15 +528,14 @@
   </section>
 
   <!-- ══════════════════════════════════════════════════════════════
-       GIVE-BACK — MilRenter is not a commercial product
+       GIVING BACK — MilRenter
   ══════════════════════════════════════════════════════════════ -->
   <section id="give-back" class="border-t border-amber-900/50 bg-amber-950/25 py-24 sm:py-28 px-6 sm:px-8">
     <div class="max-w-6xl mx-auto">
       <div class="mb-10 max-w-2xl">
-        <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-amber-400/90 mb-3">Separate from our products</p>
-        <h2 class="text-2xl sm:text-3xl font-bold text-slate-100 tracking-tight">Corporate give-back</h2>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-100 tracking-tight">Giving Back</h2>
         <p class="text-slate-400 text-sm sm:text-base leading-relaxed mt-4">
-          MilRenter is not a commercial property. It is Exemplar Copy’s nonprofit initiative: our philanthropic give-back to the veteran community and to America.
+          MilRenter is not a commercial product. It’s our community give-back—built for military families, veterans, and the people who serve.
         </p>
       </div>
 
@@ -472,7 +549,7 @@
         <div class="give-accent-bar w-full"></div>
         <div class="p-8 sm:p-10 flex flex-col sm:flex-row sm:items-start gap-6">
           <div class="h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-amber-800/70">
-            <img src="./logos/milrenter.png" alt="" class="h-full w-full object-cover" draggable="false" />
+            <img src="/logos/milrenter.png" alt="" class="h-full w-full object-cover" draggable="false" />
           </div>
           <div class="min-w-0 flex-1">
             <div class="flex flex-wrap items-center gap-2.5 mb-3">
@@ -508,18 +585,35 @@
   <footer id="contact" class="border-t border-slate-800/60 py-14 px-6 sm:px-8">
     <div class="max-w-6xl mx-auto">
 
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-10 mb-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
 
         <!-- Brand -->
-        <div class="sm:col-span-1">
-          <div class="flex items-center mb-3">
-            <img
-              src="./logo.png"
-              alt="Exemplar Copy LLC Logo"
-              class="h-8 w-auto object-contain"
-              draggable="false"
-            />
-          </div>
+        <div>
+          <a href="/" class="brand-lockup mb-4" aria-label="Exemplar Copy">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="fbg" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#1A1B3A"/><stop offset="1" stop-color="#111226"/>
+                </linearGradient>
+                <linearGradient id="fshine" x1="32" y1="0" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="fec" x1="13" y1="17" x2="51" y2="47" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#A5B4FC"/><stop offset="1" stop-color="#818CF8"/>
+                </linearGradient>
+                <clipPath id="fclip"><rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14"/></clipPath>
+              </defs>
+              <g clip-path="url(#fclip)">
+                <rect width="64" height="64" fill="url(#fbg)"/>
+                <rect width="64" height="30" fill="url(#fshine)"/>
+              </g>
+              <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#818CF8" stroke-opacity="0.55" stroke-width="3"/>
+              <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#6366F1" stroke-width="1.5"/>
+              <path fill="url(#fec)" d="M13 17h18v6.6H19.6v5.1h8.6v6.6h-8.6v5.1H31V47H13z"/>
+              <path fill="url(#fec)" d="M35.5 17H51v6.6h-8.9v16.8H51V47H35.5z"/>
+            </svg>
+            <span class="brand-word">Exemplar Copy</span>
+          </a>
           <p class="text-slate-500 text-xs leading-relaxed">
             Exemplar Copy LLC (DBA
             <a href="https://www.hashsign.io" class="text-slate-400 hover:text-indigo-300" rel="noopener noreferrer">HashSign</a>).
@@ -529,6 +623,15 @@
             NAICS 541511, 541512, 541519, 518210.
             Texas NIGP 208, 209, 918-29, 918-30, 918-71, 920-45, 920-64, 920-65.
           </p>
+        </div>
+
+        <div>
+          <p class="text-[10px] font-semibold tracking-[0.15em] uppercase text-slate-600 mb-4">Legal</p>
+          <div class="flex flex-col gap-2.5 text-sm">
+            <a href="/terms" class="text-slate-300 hover:text-white transition-colors">Terms of Use</a>
+            <a href="/privacy" class="text-slate-300 hover:text-white transition-colors">Privacy Policy</a>
+            <a href="https://www.hashsign.io" class="text-slate-300 hover:text-white transition-colors" rel="noopener noreferrer">HashSign (hashsign.io)</a>
+          </div>
         </div>
 
         <!-- Contact -->
@@ -565,7 +668,12 @@
       <!-- Bottom bar -->
       <div class="border-t border-slate-800/50 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
         <p class="text-slate-700 text-xs">&copy; 2026 Exemplar Copy LLC. All rights reserved.</p>
-        <p class="text-slate-800 text-xs">San Antonio, TX 78253 &nbsp;·&nbsp; United States</p>
+        <p class="text-slate-500 text-xs flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-1">
+          <a href="/terms" class="hover:text-slate-300">Terms of Use</a>
+          <a href="/privacy" class="hover:text-slate-300">Privacy Policy</a>
+          <a href="https://www.hashsign.io" class="hover:text-slate-300" rel="noopener noreferrer">HashSign (hashsign.io)</a>
+          <span>San Antonio, TX 78253 · United States</span>
+        </p>
       </div>
 
     </div>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Exemplar Copy LLC</title>
+  <meta name="description" content="Privacy Policy for Exemplar Copy LLC (DBA HashSign), including zero-knowledge processing, audit records, and your privacy rights." />
+  <link rel="canonical" href="https://exemplarcopy.com/privacy" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0a0a12" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Exemplar Copy LLC" />
+  <meta property="og:title" content="Privacy Policy — Exemplar Copy LLC" />
+  <meta property="og:description" content="Privacy Policy for Exemplar Copy LLC (DBA HashSign), including zero-knowledge processing, audit records, and your privacy rights." />
+  <meta property="og:url" content="https://exemplarcopy.com/privacy" />
+  <meta property="og:image" content="https://exemplarcopy.com/brand/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Privacy Policy — Exemplar Copy LLC" />
+  <meta name="twitter:description" content="Privacy Policy for Exemplar Copy LLC (DBA HashSign), including zero-knowledge processing, audit records, and your privacy rights." />
+  <meta name="twitter:image" content="https://exemplarcopy.com/brand/og-image.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: { DEFAULT: '#6366f1', dim: '#4f46e5' },
+          },
+        },
+      },
+    }
+  </script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root { --brand: #6366f1; }
+
+    body {
+      background-color: #0d0f14;
+      background-image:
+        linear-gradient(rgba(99,102,241,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99,102,241,0.035) 1px, transparent 1px);
+      background-size: 52px 52px;
+    }
+
+    /* Hero radial glow */
+    .hero-glow::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 72% 55% at 50% 28%, rgba(99,102,241,0.11) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Staggered fade-up animations */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .anim { opacity: 0; animation: fadeUp 0.65s ease forwards; }
+    .d1 { animation-delay: 0.05s; }
+    .d2 { animation-delay: 0.15s; }
+    .d3 { animation-delay: 0.25s; }
+    .d4 { animation-delay: 0.38s; }
+    .d5 { animation-delay: 0.50s; }
+
+    /* Product card hover */
+    .product-card {
+      transition: transform 0.26s ease, box-shadow 0.26s ease, border-color 0.26s ease;
+    }
+    .product-card:hover {
+      /* Tailwind hover:-translate-y-1 handles lift; add deeper glow on top */
+      box-shadow: 0 0 0 1px rgba(99,102,241,0.4), 0 28px 64px rgba(0,0,0,0.5);
+      border-color: rgba(99,102,241,0.4);
+    }
+    .product-card:hover .card-icon {
+      border-color: rgba(99,102,241,0.45);
+    }
+    .product-card:hover .visit-link {
+      color: #818cf8;
+    }
+
+    /* Thin accent bar at card top on hover */
+    .card-accent-bar {
+      height: 2px;
+      background: linear-gradient(90deg, #6366f1, #8b5cf6);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+      border-radius: 2px 2px 0 0;
+    }
+    .product-card:hover .card-accent-bar { transform: scaleX(1); }
+
+    .give-card {
+      transition: transform 0.26s ease, box-shadow 0.26s ease, border-color 0.26s ease;
+    }
+    .give-card:hover {
+      box-shadow: 0 0 0 1px rgba(245,158,11,0.45), 0 28px 64px rgba(0,0,0,0.5);
+      border-color: rgba(245,158,11,0.55);
+    }
+    .give-card:hover .visit-link { color: #fbbf24; }
+    .give-accent-bar {
+      height: 2px;
+      background: linear-gradient(90deg, #d97706, #fbbf24);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .give-card:hover .give-accent-bar { transform: scaleX(1); }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      min-width: 0;
+    }
+    .brand-mark { width: 36px; height: 36px; flex: none; display: block; }
+    .brand-word {
+      color: #ffffff;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      font-size: 1.08rem;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .brand-lockup:hover .brand-word { text-shadow: 0 0 16px rgba(129, 140, 248, 0.65); }
+    .nav-toggle {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .icon-close { display: none; }
+    .nav-drawer { display: none; }
+    #nav-toggle:checked ~ .site-bar .icon-open { display: none; }
+    #nav-toggle:checked ~ .site-bar .icon-close { display: block; }
+    #nav-toggle:checked ~ .nav-drawer { display: block; }
+    @media (min-width: 1024px) {
+      .nav-drawer { display: none !important; }
+    }
+  
+    .legal h2 { margin-top: 2.6rem; font-size: 1.25rem; font-weight: 700; color: #f8fafc; letter-spacing: -0.02em; }
+    .legal h2:first-child { margin-top: 0; }
+    .legal h3 { margin-top: 1.15rem; font-size: 0.98rem; font-weight: 600; color: #e2e8f0; }
+    .legal p, .legal li { color: #cbd5e1; font-size: 0.95rem; line-height: 1.7; }
+    .legal p { margin-top: 0.85rem; }
+    .legal ul { margin-top: 0.75rem; padding-left: 1.15rem; list-style: disc; }
+    .legal li + li { margin-top: 0.4rem; }
+    .legal a { color: #a5b4fc; text-underline-offset: 2px; }
+    .legal a:hover { color: #e0e7ff; }
+    .legal .scope h2 { margin-top: 0; font-size: 1.05rem; }
+</style>
+</head>
+<body class="text-slate-300 font-sans antialiased min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 border-b border-slate-800/60 bg-[#0d0f14]/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-6 sm:px-8">
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" aria-label="Open menu" />
+      <div class="site-bar h-16 flex items-center justify-between gap-4">
+        <a href="/" class="brand-lockup" aria-label="Exemplar Copy">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="hbg" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#1A1B3A"/><stop offset="1" stop-color="#111226"/>
+              </linearGradient>
+              <linearGradient id="hshine" x1="32" y1="0" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="hec" x1="13" y1="17" x2="51" y2="47" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#A5B4FC"/><stop offset="1" stop-color="#818CF8"/>
+              </linearGradient>
+              <clipPath id="hclip"><rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14"/></clipPath>
+            </defs>
+            <g clip-path="url(#hclip)">
+              <rect width="64" height="64" fill="url(#hbg)"/>
+              <rect width="64" height="30" fill="url(#hshine)"/>
+            </g>
+            <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#818CF8" stroke-opacity="0.55" stroke-width="3"/>
+            <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#6366F1" stroke-width="1.5"/>
+            <path fill="url(#hec)" d="M13 17h18v6.6H19.6v5.1h8.6v6.6h-8.6v5.1H31V47H13z"/>
+            <path fill="url(#hec)" d="M35.5 17H51v6.6h-8.9v16.8H51V47H35.5z"/>
+          </svg>
+          <span class="brand-word">Exemplar Copy</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-6 text-sm text-slate-400" aria-label="Primary">
+          <a href="/#products" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Products</a>
+          <a href="/#give-back" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Give-Back</a>
+          <a href="/terms" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Terms</a>
+          <a href="/privacy" class="text-white font-medium hover:text-white transition-colors duration-200 whitespace-nowrap" aria-current="page">Privacy</a>
+          <a href="/#contact" class="hover:text-slate-200 transition-colors duration-200 whitespace-nowrap">Contact</a>
+          <a href="mailto:ceo@exemplarcopy.com" class="ml-1 px-4 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-brand/50 hover:text-slate-100 transition-colors duration-200 text-xs font-medium whitespace-nowrap">Get in Touch</a>
+        </nav>
+        <label for="nav-toggle" class="lg:hidden inline-flex items-center justify-center w-10 h-10 shrink-0 rounded-lg border border-slate-700 text-slate-100 cursor-pointer">
+          <span class="sr-only">Menu</span>
+          <svg class="icon-open w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </label>
+      </div>
+      <div class="nav-drawer border-t border-slate-800/70 py-2" aria-label="Mobile">
+        <a href="/#products" class="block py-3 text-sm text-slate-300 hover:text-white">Products</a>
+        <a href="/#give-back" class="block py-3 text-sm text-slate-300 hover:text-white">Give-Back</a>
+        <a href="/terms" class="block py-3 text-sm text-slate-300 hover:text-white">Terms</a>
+        <a href="/privacy" class="block py-3 text-sm text-white font-medium hover:text-white" aria-current="page">Privacy</a>
+        <a href="/#contact" class="block py-3 text-sm text-slate-300 hover:text-white">Contact</a>
+        <a href="mailto:ceo@exemplarcopy.com" class="mt-2 mb-3 inline-flex px-4 py-2 rounded-lg border border-slate-700 text-slate-200 text-xs font-medium">Get in Touch</a>
+      </div>
+    </div>
+  </header>
+  <main class="legal flex-1 px-6 sm:px-8 py-14 sm:py-16">
+    <div class="max-w-3xl mx-auto break-words">
+
+      <p class="text-[11px] font-semibold tracking-[0.18em] uppercase text-indigo-300/80 mb-4">Legal</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-50 tracking-tight">Privacy Policy</h1>
+      <p class="mt-3 text-sm text-slate-400">Effective &amp; Last Updated: December 12, 2026</p>
+      <nav class="mt-6 inline-flex max-w-full flex-wrap gap-1 rounded-full border border-slate-700 bg-slate-950/80 p-1" aria-label="Legal documents">
+        <a href="/terms" class="px-4 py-1.5 rounded-full text-sm font-medium text-slate-300 hover:text-white">Terms of Use</a>
+        <a href="/privacy" aria-current="page" class="px-4 py-1.5 rounded-full text-sm font-medium bg-brand text-white">Privacy Policy</a>
+      </nav>
+      <nav class="mt-5 flex flex-wrap gap-2" aria-label="On this page">
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#controller">1. Controller</a>
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#minimization">2. What we process</a>
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#ledger">3. Public ledger</a>
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#use-info">4. How we use information</a>
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#subprocessors">5. Providers</a>
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#cookies">6. Cookies</a>
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#security">7. Security &amp; retention</a>
+        <a class="text-[11px] px-2.5 py-1 rounded-full border border-slate-700 text-slate-300 hover:text-white hover:border-indigo-400/40" href="#rights">8. Your rights</a>
+      </nav>
+      <div class="mt-8">
+
+        <section class="scope rounded-2xl border border-indigo-500/25 bg-slate-950/75 p-6 sm:p-7" aria-labelledby="scope-heading">
+          <h2 id="scope-heading">Umbrella scope</h2>
+          <p>This document is the umbrella notice for <strong class="text-slate-100">Exemplar Copy LLC</strong> (DBA <a href="https://www.hashsign.io">HashSign</a>), and for every product, SaaS application, mobile app, REST API, domain, and community initiative the company operates, including:</p>
+          <ul>
+            <li><a href="https://www.hashsign.io">HashSign.io</a> — browser multi-party cryptographic sealing and electronic signatures, zero-knowledge Deal Room links, and the B2B/Agency REST API at hashsign.io.</li>
+            <li><a href="https://hashsign.app">HashSign Mobile</a> — the iOS and Android app “HashSign: Sign PDF &amp; Contracts,” distributed on the Apple App Store and Google Play, at hashsign.app.</li>
+            <li><a href="https://www.hashsignguard.app">HashSign Guard</a> — on-device post-quantum file vault and cryptographic audit software for desktop, at hashsignguard.app.</li>
+            <li><a href="https://www.redkyn.com">RedKyn</a> — post-quantum off-grid mesh and hybrid on-device and cloud AI tools at redkyn.com.</li>
+            <li><a href="https://www.milrenter.com">MilRenter</a> — a non-commercial community give-back for military families, veterans, and the people who serve, at milrenter.com.</li>
+            <li><a href="https://exemplarcopy.com">exemplarcopy.com</a> — this corporate website.</li>
+            <li>Future software, websites, APIs, and mobile applications published by Exemplar Copy LLC.</li>
+          </ul>
+          <p>Product-specific enterprise order forms, government contracts, and supplemental product notices — including security and API documentation on hashsign.io — apply alongside this umbrella document. If a signed product-specific term conflicts directly with this document, the product-specific term governs for that conflict only.</p>
+        </section>
+
+      </div>
+      <section id="controller" aria-labelledby="controller-heading">
+        <h2 id="controller-heading">1. Data Controller &amp; Portfolio Scope</h2>
+        <p>The controller for personal information described here is <strong class="text-slate-100">Exemplar Copy LLC</strong>, 12203 Presidio Path, San Antonio, TX 78253, United States. Privacy requests go to <a href="mailto:ceo@exemplarcopy.com">ceo@exemplarcopy.com</a>.</p>
+        <p>This policy covers the same portfolio as the <a href="/terms">Terms of Use</a>: HashSign.io (including the REST API and zero-knowledge Deal Room), HashSign Mobile, HashSign Guard, RedKyn, MilRenter, exemplarcopy.com, and future products published by Exemplar Copy LLC. A product may process less than the full list below. Local-only tools process data on your device and may send nothing to us unless you turn on an optional network feature.</p>
+      </section>
+      <section id="minimization" aria-labelledby="minimization-heading">
+        <h2 id="minimization-heading">2. Architecture-First Data Minimization</h2>
+        <p>We design products so that document plaintext stays out of our systems whenever the architecture allows it. Three different kinds of processing apply. They are not interchangeable.</p>
+        <h3>(a) Local browser and zero-knowledge processing</h3>
+        <p>HashSign sealing can compute a SHA-384 digest in the browser or on the device. Zero-knowledge Deal Room links can encrypt files in the client with AES-256-GCM before transit. In that mode, plaintext stays in browser or device memory, and what we relay is ciphertext with an automatic time-to-live purge. We do not hold the decryption key, and we cannot read those plaintext payloads.</p>
+        <h3>(b) Account, organization, and API metadata</h3>
+        <p>When you create an account or call an API, we process the records needed to run the account: email address, name, organization name, hashed API key identifiers and key prefixes (not the secret itself after issuance), subscription tier, quota counters, and support correspondence. exemplarcopy.com itself is a static site. Mail you send to ceo@exemplarcopy.com is support correspondence.</p>
+        <h3>(c) Electronic-signature and cryptographic audit evidence</h3>
+        <p>When you use a signing flow that produces an audit trail, we process the evidence required to show what happened: signer email and display name, timestamps, IP address, user agent, the document’s cryptographic digest, ML-DSA-65 signature metadata, and Hedera consensus transaction or sequence identifiers. That record is how a later reader can check a tamper-evident trail. It is not a copy of the document file on the public ledger.</p>
+      </section>
+      <section id="ledger" aria-labelledby="ledger-heading">
+        <h2 id="ledger-heading">3. Public Distributed Ledger Disclosure</h2>
+        <p>Only non-reversible cryptographic hashes, anchors, and consensus metadata are broadcast to Hedera Mainnet or Testnet. Names, email addresses, and document files are not written to the ledger. Ledger entries are public by design of the network and cannot be deleted from decentralized consensus history, including after you close an account. Do not place secrets in a field that a product says will be anchored.</p>
+      </section>
+      <section id="use-info" aria-labelledby="use-heading">
+        <h2 id="use-heading">4. How We Use Information &amp; Strict Commitments</h2>
+        <p>We use personal information to provide the product you asked for, authenticate users, enforce quotas, secure the service, bill paid plans, respond to support, keep legally required records, and produce the audit evidence described above.</p>
+        <ul>
+          <li><strong class="text-slate-100">We never sell or rent personal data.</strong></li>
+          <li><strong class="text-slate-100">We never share personal data for cross-context behavioral ad-broker tracking.</strong></li>
+          <li><strong class="text-slate-100">We never train generative AI or LLM foundation models on customer documents or private files.</strong></li>
+        </ul>
+        <p>On-device features such as HashSign AI clause flags and RedKyn offline models run locally for that feature. Optional cloud chat on RedKyn is a separate, billed request and is not a license to train foundation models on your files.</p>
+      </section>
+      <section id="subprocessors" aria-labelledby="subprocessors-heading">
+        <h2 id="subprocessors-heading">5. Payment Processors &amp; Infrastructure Providers</h2>
+        <p>Covered products use the providers below for the roles listed. Not every product uses every provider. Card numbers for web plans are collected by Stripe and do not touch our servers.</p>
+        <ul>
+          <li><strong class="text-slate-100">Stripe</strong> — web SaaS and API billing, invoices, and the customer cancellation portal.</li>
+          <li><strong class="text-slate-100">Apple and Google</strong> — mobile store distribution and store billing for HashSign Mobile and any other app we publish in those stores.</li>
+          <li><strong class="text-slate-100">Vercel</strong> — edge hosting and CDN for product web applications that are deployed there.</li>
+          <li><strong class="text-slate-100">Supabase</strong> — database and authentication for product applications that store account records, with encryption at rest and row-level security.</li>
+          <li><strong class="text-slate-100">Hedera Consensus Service</strong> — public anchoring of cryptographic digests and consensus metadata.</li>
+        </ul>
+        <p>We may replace a provider that performs the same role. We do not authorize those providers to use customer content for their own advertising.</p>
+      </section>
+      <section id="cookies" aria-labelledby="cookies-heading">
+        <h2 id="cookies-heading">6. Cookies &amp; Local Storage</h2>
+        <p>Product applications use cookies and local storage only for functional needs: session authentication, CSRF and rate-limit security, and UI preferences you set. We do not run third-party advertising networks and we do not use advertising cookies. The corporate site at exemplarcopy.com does not require an account cookie.</p>
+      </section>
+      <section id="security" aria-labelledby="security-heading">
+        <h2 id="security-heading">7. Data Security, Retention &amp; Deletion</h2>
+        <p>Traffic to our servers uses TLS 1.2 or TLS 1.3. Account records stored with our database provider are encrypted at rest with AES-256. Ephemeral Deal Room ciphertext is deleted automatically when its time-to-live ends. Local vaults and on-device keys remain on your hardware.</p>
+        <p>We keep account records while the account is active. We keep billing, tax, and audit-trail records for the period the law or a government contract requires, and then delete or de-identify them. Public ledger anchors cannot be removed. Support email is kept long enough to resolve the request and to meet legal hold duties.</p>
+        <p>To delete an account, email <a href="mailto:ceo@exemplarcopy.com">ceo@exemplarcopy.com</a> from the account address and ask for deletion. We will delete or de-identify account metadata we control, subject to the retention rules above and to ledger entries we cannot erase. We may ask you to confirm you control the account before we act.</p>
+      </section>
+      <section id="rights" aria-labelledby="rights-heading">
+        <h2 id="rights-heading">8. Your Privacy Rights</h2>
+        <p>Where you live, you may have rights under the Texas Data Privacy and Security Act (TDPSA), the California Consumer Privacy Act as amended by the CPRA, the privacy laws of Virginia, Colorado, and other U.S. states, and, where they apply, the EEA and UK GDPR.</p>
+        <p>Those rights can include access, correction, export, deletion, and opting out of sale or targeted advertising. We do not sell personal information and we do not share it for cross-context behavioral advertising, so those opt-outs are already our practice. We will not discriminate against you for exercising a privacy right.</p>
+        <p>To use a right, email <a href="mailto:ceo@exemplarcopy.com">ceo@exemplarcopy.com</a>. We will verify the request and respond within the time the applicable law requires. If we deny a request, you may appeal by replying to that decision. If we deny the appeal, you may contact the Texas Attorney General to submit a complaint, as provided by the TDPSA, or the regulator in your state or country.</p>
+        <p>Our infrastructure is hosted in the United States. If you send information from outside the United States, you understand it will be processed in the United States, where privacy laws differ from those in your country.</p>
+        <p>The products are not directed to children under 13, and we do not knowingly collect personal information from children under 13. In the EEA and UK we do not offer the products to children under 16. If you believe a child provided personal information, email us and we will delete it.</p>
+      </section>
+
+    </div>
+  </main>
+<footer id="contact" class="border-t border-slate-800/60 py-14 px-6 sm:px-8">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
+
+        <!-- Brand -->
+        <div>
+          <a href="/" class="brand-lockup mb-4" aria-label="Exemplar Copy">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="fbg" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#1A1B3A"/><stop offset="1" stop-color="#111226"/>
+                </linearGradient>
+                <linearGradient id="fshine" x1="32" y1="0" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="fec" x1="13" y1="17" x2="51" y2="47" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#A5B4FC"/><stop offset="1" stop-color="#818CF8"/>
+                </linearGradient>
+                <clipPath id="fclip"><rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14"/></clipPath>
+              </defs>
+              <g clip-path="url(#fclip)">
+                <rect width="64" height="64" fill="url(#fbg)"/>
+                <rect width="64" height="30" fill="url(#fshine)"/>
+              </g>
+              <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#818CF8" stroke-opacity="0.55" stroke-width="3"/>
+              <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14" fill="none" stroke="#6366F1" stroke-width="1.5"/>
+              <path fill="url(#fec)" d="M13 17h18v6.6H19.6v5.1h8.6v6.6h-8.6v5.1H31V47H13z"/>
+              <path fill="url(#fec)" d="M35.5 17H51v6.6h-8.9v16.8H51V47H35.5z"/>
+            </svg>
+            <span class="brand-word">Exemplar Copy</span>
+          </a>
+          <p class="text-slate-500 text-xs leading-relaxed">
+            Exemplar Copy LLC (DBA
+            <a href="https://www.hashsign.io" class="text-slate-400 hover:text-indigo-300" rel="noopener noreferrer">HashSign</a>).
+            Veteran-Owned Small Business (VOSB).
+            SAM.gov Active. UEI SU5AQEZ82F19. CAGE 28C24.
+            Texas CMBL Registered Vendor.
+            NAICS 541511, 541512, 541519, 518210.
+            Texas NIGP 208, 209, 918-29, 918-30, 918-71, 920-45, 920-64, 920-65.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-[10px] font-semibold tracking-[0.15em] uppercase text-slate-600 mb-4">Legal</p>
+          <div class="flex flex-col gap-2.5 text-sm">
+            <a href="/terms" class="text-slate-300 hover:text-white transition-colors">Terms of Use</a>
+            <a href="/privacy" class="text-slate-300 hover:text-white transition-colors">Privacy Policy</a>
+            <a href="https://www.hashsign.io" class="text-slate-300 hover:text-white transition-colors" rel="noopener noreferrer">HashSign (hashsign.io)</a>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <p class="text-[10px] font-semibold tracking-[0.15em] uppercase text-slate-600 mb-4">Contact</p>
+          <a
+            href="mailto:ceo@exemplarcopy.com"
+            class="group flex items-center gap-2 text-slate-400 hover:text-brand text-sm transition-colors duration-200"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-600 group-hover:text-brand transition-colors flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+            </svg>
+            ceo@exemplarcopy.com
+          </a>
+        </div>
+
+        <!-- Address -->
+        <div>
+          <p class="text-[10px] font-semibold tracking-[0.15em] uppercase text-slate-600 mb-4">Principal office</p>
+          <address class="not-italic flex items-start gap-2 text-slate-400 text-sm leading-relaxed">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+            <span>
+              12203 Presidio Path<br />
+              San Antonio, TX 78253
+            </span>
+          </address>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="border-t border-slate-800/50 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-slate-700 text-xs">&copy; 2026 Exemplar Copy LLC. All rights reserved.</p>
+        <p class="text-slate-500 text-xs flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-1">
+          <a href="/terms" class="hover:text-slate-300">Terms of Use</a>
+          <a href="/privacy" class="hover:text-slate-300">Privacy Policy</a>
+          <a href="https://www.hashsign.io" class="hover:text-slate-300" rel="noopener noreferrer">HashSign (hashsign.io)</a>
+          <span>San Antonio, TX 78253 · United States</span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>

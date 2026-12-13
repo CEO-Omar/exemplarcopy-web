@@ -6,6 +6,8 @@
 - DBA: HashSign
 - HashSign: https://www.hashsign.io
 - Website: https://exemplarcopy.com
+- Terms of Use: https://exemplarcopy.com/terms
+- Privacy Policy: https://exemplarcopy.com/privacy
 - Classification: Veteran-Owned Small Business (VOSB)
 - SAM.gov: Active
 - UEI: SU5AQEZ82F19
@@ -14,3 +16,11 @@
 - Address: 12203 Presidio Path, San Antonio, TX 78253
 - NAICS: 541511, 541512, 541519, 518210
 - Texas NIGP: 208, 209, 918-29, 918-30, 918-71, 920-45, 920-64, 920-65
+
+## Properties
+
+- [HashSign.io](https://www.hashsign.io): Cryptographic sealing, electronic signatures, zero-knowledge Deal Room, and REST API.
+- [HashSign Mobile](https://hashsign.app): iOS and Android signing app.
+- [HashSign Guard](https://www.hashsignguard.app): On-device post-quantum file vault.
+- [RedKyn](https://www.redkyn.com): Post-quantum off-grid mesh and hybrid AI.
+- [MilRenter](https://www.milrenter.com): Community give-back for military families, veterans, and the people who serve.
