@@ -1,37 +1,16 @@
 # Exemplar Copy LLC
 
-> Veteran-Owned Small Business (VOSB) and Texas CMBL Registered Vendor. SAM.gov registration is Active — All Awards (Expiration: Nov 30, 2027). Flagship platform and DBA: HashSign (https://www.hashsign.io).
+> Exemplar Copy LLC (DBA HashSign). Veteran-Owned Small Business (VOSB). Texas CMBL Registered Vendor. SAM.gov Active.
 
-Exemplar Copy LLC builds digital products. HashSign, its flagship platform and Texas SOS assumed name (filed Oct 27, 2026), provides post-quantum cryptographic sealing, a zero-knowledge Deal Room, Hedera HCS anchoring, and a B2B/Agency REST API at https://www.hashsign.io.
-
-The company is 100% Honorably Discharged U.S. Military Veteran-Owned. Socioeconomic classification: Veteran-Owned Small Business (VOSB). SBA VetCert VOSB is in progress. This record does not claim any other veteran certification.
-
-## Entity
-
-- Legal name: Exemplar Copy LLC
-- Flagship platform / DBA: HashSign
+- Entity: Exemplar Copy LLC
+- DBA: HashSign
 - HashSign: https://www.hashsign.io
-- Corporate site: https://exemplarcopy.com
-- Email: ceo@exemplarcopy.com
-- Principal office: 12203 Presidio Path, San Antonio, TX 78253, US
-- Texas SOS Assumed Name (HashSign): filed Oct 27, 2026
-
-## Federal and Texas procurement
-
-- SAM.gov status: Active — All Awards (Exp. Nov 30, 2027)
+- Website: https://exemplarcopy.com
+- Classification: Veteran-Owned Small Business (VOSB)
+- SAM.gov: Active
 - UEI: SU5AQEZ82F19
-- CAGE Code: 28C24
+- CAGE: 28C24
 - State of Texas: Texas CMBL Registered Vendor
-- Socioeconomic status: Veteran-Owned Small Business (VOSB)
-- Ownership: 100% Honorably Discharged U.S. Military Veteran-Owned
-- SBA VetCert: VOSB In Progress
+- Address: 12203 Presidio Path, San Antonio, TX 78253
 - NAICS: 541511, 541512, 541519, 518210
-- Texas NIGP commodity classes: 208, 209, 918-29, 918-30, 918-71, 920-45, 920-64, 920-65
-
-## Properties
-
-- [HashSign](https://www.hashsign.io): Flagship platform. Post-quantum cryptographic sealing, zero-knowledge Deal Room, Hedera HCS anchoring, and B2B/Agency REST API.
-- [HashSign Mobile](https://hashsign.app): iOS and Android signing app.
-- [HashSign Guard](https://www.hashsignguard.app): On-device post-quantum file vault.
-- [RedKyn](https://www.redkyn.com): Post-quantum off-grid mesh and hybrid AI.
-- [MilRenter](https://www.milrenter.com): Nonprofit give-back for military rentals and mil-to-mil VA home sales. Not a commercial product line.
+- Texas NIGP: 208, 209, 918-29, 918-30, 918-71, 920-45, 920-64, 920-65
